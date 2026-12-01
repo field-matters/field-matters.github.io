@@ -136,18 +136,25 @@ The main metric for ranking is **MER**, following [Ginn et al. (2026)](https://a
 We will average each language's evaluation metric scores per language set.
 
 ## Output submission
-Submission format and method TBA very soon.
+Submission method details TBA very soon.
 
-Several submissions can be made, but only **one main submission** (to be decided by the participants before the result announcement) will be considered. The main submission is to be specified **per track**; it can a different system *per track* (but *not inside a track*).
+### Submission format
+The output file should be a filled version of the test CSV per track (cf. [dummy submissions](https://github.com/field-matters/ST2027/tree/main/dummy_submission) on the GitHub repository).  
+The `glosses` column should be filled with the system prediction. Additionally, the `segmentation` column can also be provided (for the *optional* complementary evaluation).
+The structure of the file (row and column order) should be kept.
+
+### Submission method
+Several submissions can be made, but only **one main submission** (to be decided by the participants before the result announcement) will be considered.  
+The main submission is to be specified **per track**. When participating in both tracks, the system or approach may be different across tracks but not **within** the track (i.e., the predictions for the five languages should come from one approach).
 
 The deadline for the submission is: **08/12/2026** (AoE).
 
 ## System description
-Participation in the Shared Task is valid **only** when a system description article is written about the output submission. We acknowledge that the timeline for the Shared Task is quite tight: we therefore recommend that each participant start writing it as soon as possible.  
+Participation in the Shared Task is valid **only** when a system description article is written about the output submission. Each team should write **one** system description covering all tracks in which it participated. We acknowledge that the timeline for the Shared Task is quite tight: we therefore recommend that each participating team start writing it as soon as possible.  
 Please let us know if you require any deadline extension or any support regarding the writing (e.g., mentorship).  
 
 System descriptions mostly follow the general policy as for our workshop submissions (i.e., the standard \*ACL submissions). Articles should use the same \*ACL template. However, there are two differences:
-- Page length: system description articles should have a maximum of **6 pages** (excluding Limitations, Ethical considerations, References, and Appendices) for the submission (there will be an extra page for the camera-ready version)
+- Page length: system description articles should have a maximum of **6 pages** (excluding Limitations, Ethical considerations, References, and Appendices) for the submission (there will be an extra page for the camera-ready version).
 - Anonymity: the submissions should not be anonymised. It should be clear to the reviewer which submission is described (e.g., a title with the team name).
 
 The system description should be clear about the following points:
@@ -156,9 +163,11 @@ The system description should be clear about the following points:
 - the licence of any *external* datasets
 - the model(s) which were used
 - the overall methodology of the system
-- the systems leading to the submitted outputs for the shared task, with an emphasis on **one main submission**.
+- the systems leading to the submitted outputs for the shared task, with an emphasis on the **main submission**.
 
-System descriptions for the Shared Task should also be submitted on the main OpenReview submission platform (cf. workshop guidelines). Accepted system descriptions will also be in the workshop proceedings.  
+If your system differs across tracks, please state clearly which method or data applies to each track.
+
+System descriptions for the Shared Task should be submitted on the main OpenReview submission platform (cf. workshop guidelines) by selecting the `Shared Task system description` article type. Accepted system descriptions will also be in the workshop proceedings.  
 The deadline for the system description article is: **15/12/2026** (AoE).
 
 The citation for our Findings article regarding the Shared Task will be given soon.
