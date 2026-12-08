@@ -10,7 +10,8 @@ image: https://field-matters.github.io/logo.jpg
 - [Announcements and general contact (Google group)](https://groups.google.com/g/fm-shared-task-glossing-2027)
 - [GitHub repository](https://github.com/field-matters/ST2027)
 - [Registration (Google form)](https://forms.gle/v8wYmSyyLHptSfov9)
-- [Codabench competition](https://www.codabench.org/competitions/18724/)
+- [Codabench competition](https://www.codabench.org/competitions/18724/) (deadline: 10/12/2026)
+- [System description form](https://forms.gle/FYBStQ4k4NuG7Ecd6) (deadline: 11/12/2026)
 
 ## Important dates (DD/MM/YYYY)
 - Shared Task details finalised: 26/10/2026
@@ -89,6 +90,9 @@ The task will cover the following languages:
   - Japhug (`jya`, `japh1234`): Sino-Tibetan (Gyalrong) language spoken in Southwestern China
   - Mukri Kurdish (`ckb`, `mukr1239`): Indo-European (Indo-Iranian) language spoken in the northwestern part of Iran; it belongs to the dialect group of Central Kurdish (`ckb`).
   - Tsou (`tsu`, `tsou1248`): Austronesian language spoken in Taiwan.
+- [NEW] **2 surprise languages** with test datasets (and small dev sets):
+  - Sakha (`sah`, `yaku1245`): Turkic language spoken in Siberia.
+  - Shughni (`sgh`, `shug1248`): Indo-European (Indo-Iranian) language spoken in Tajikistan and Afghanistan.
 
 The corresponding citations for the languages are detailed in a section below.
 
@@ -187,7 +191,7 @@ If your system differs across tracks, please state clearly which method or data 
 System descriptions for the Shared Task should be submitted on the main OpenReview submission platform (cf. workshop guidelines) by selecting the `Shared Task system description` article type. Accepted system descriptions will also be in the workshop proceedings.  
 The deadline for the system description article is: **15/12/2026** (AoE).
 
-The citation for our Findings article regarding the Shared Task will be given soon.
+The citation for our Findings article regarding the Shared Task will be given soon (after the Shared Task results).
 
 
 
