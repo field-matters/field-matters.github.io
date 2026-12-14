@@ -20,9 +20,9 @@ image: https://field-matters.github.io/logo.jpg
 - Phase 3: Test set release (beginning of the test phase): 16/11/2026
 - Output submission deadline: ~~08/12/2026~~ **10/12/2026**
 - Output and system description form deadline: 11/12/2026
-- System description deadline: 15/12/2026
-- Notification of acceptance: 11/01/2027
-- Camera-ready deadline: 22/01/2027
+- System description deadline: ~~15/12/2026~~ **22/12/2026** (extended)
+- Notification of acceptance: ~~11/01/2027~~ 18/01/2027
+- Camera-ready deadline: ~~22/01/2027~~ 26/01/2027
 - Workshop date: 14/03/2027
 
 **All deadlines are 23:59 UTC-12 ('Anywhere on Earth').**
@@ -189,7 +189,7 @@ The system description should be clear about the following points:
 If your system differs across tracks, please state clearly which method or data applies to each track.
 
 System descriptions for the Shared Task should be submitted on the main OpenReview submission platform (cf. workshop guidelines) by selecting the `Shared Task system description` article type. Accepted system descriptions will also be in the workshop proceedings.  
-The deadline for the system description article is: **15/12/2026** (AoE).
+The deadline for the system description article is: ~~15/12/2026~~ **22/12/2026** (AoE).
 
 The citation for our Findings article regarding the Shared Task will be given soon (after the Shared Task results).
 
